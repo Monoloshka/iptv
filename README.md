@@ -1,7 +1,3 @@
-Наблюдаем блокировки Github в Казахстане что может вызвать недоступность плейлиста с телеканалами но можно решить проблему через обход блокировок VPN/proxy/Zapret/ByebyeDPI для домена raw.githubusercontent.com.
-
-https://tengrinews.kz/curious/github-cherez-vpn-kazahstantsyi-jaluyutsya-problemyi-597680/
-
 Новый запасной репозиторий: https://gitea.com/Monoloshka/BeeTV
 
 tv.m3u это список телеканалов которые которые не имеют отношение к BeeTV и Beeline KZ но доступны через Beeline KZ.
